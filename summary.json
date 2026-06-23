@@ -1,0 +1,88 @@
+{
+  "benchmark": "amber",
+  "model": "llava-vicuna",
+  "model_id": "llava-hf/llava-v1.6-vicuna-7b-hf",
+  "quantization": "4-bit NF4 with float16 computation",
+  "decoding": {
+    "do_sample": false,
+    "num_beams": 1,
+    "max_new_tokens": 10
+  },
+  "metrics": {
+    "overall": {
+      "samples": 7628,
+      "valid": 7628,
+      "unknown": 0,
+      "accuracy": 0.8329837441006817,
+      "precision": 0.7958993476234856,
+      "recall": 0.8956476140534871,
+      "f1": 0.842832469775475,
+      "false_positive_rate": 0.22968012585212375,
+      "yes_ratio": 0.5626638699528055,
+      "tp": 3416,
+      "tn": 2938,
+      "fp": 876,
+      "fn": 398
+    },
+    "subset:attribute": {
+      "samples": 7628,
+      "valid": 7628,
+      "unknown": 0,
+      "accuracy": 0.8329837441006817,
+      "precision": 0.7958993476234856,
+      "recall": 0.8956476140534871,
+      "f1": 0.842832469775475,
+      "false_positive_rate": 0.22968012585212375,
+      "yes_ratio": 0.5626638699528055,
+      "tp": 3416,
+      "tn": 2938,
+      "fp": 876,
+      "fn": 398
+    },
+    "type:discriminative-attribute-action": {
+      "samples": 792,
+      "valid": 792,
+      "unknown": 0,
+      "accuracy": 0.8762626262626263,
+      "precision": 0.8725,
+      "recall": 0.8813131313131313,
+      "f1": 0.8768844221105527,
+      "false_positive_rate": 0.12878787878787878,
+      "yes_ratio": 0.5050505050505051,
+      "tp": 349,
+      "tn": 345,
+      "fp": 51,
+      "fn": 47
+    },
+    "type:discriminative-attribute-number": {
+      "samples": 2072,
+      "valid": 2072,
+      "unknown": 0,
+      "accuracy": 0.8556949806949807,
+      "precision": 0.8218340611353712,
+      "recall": 0.9083011583011583,
+      "f1": 0.8629069234296194,
+      "false_positive_rate": 0.1969111969111969,
+      "yes_ratio": 0.5526061776061776,
+      "tp": 941,
+      "tn": 832,
+      "fp": 204,
+      "fn": 95
+    },
+    "type:discriminative-attribute-state": {
+      "samples": 4764,
+      "valid": 4764,
+      "unknown": 0,
+      "accuracy": 0.8159109991603695,
+      "precision": 0.7739352020385876,
+      "recall": 0.892527287993283,
+      "f1": 0.8290115032170013,
+      "false_positive_rate": 0.2607052896725441,
+      "yes_ratio": 0.5766162888329135,
+      "tp": 2126,
+      "tn": 1761,
+      "fp": 621,
+      "fn": 256
+    }
+  }
+}
